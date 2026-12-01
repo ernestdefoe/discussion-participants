@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\DiscussionParticipants\Listener;
+namespace ErnestDefoe\DiscussionParticipants\Listener;
 
-use Ernestdefoe\DiscussionParticipants\ParticipantSynchronizer;
+use ErnestDefoe\DiscussionParticipants\ParticipantSynchronizer;
 use Flarum\Post\Event\Deleted;
 use Flarum\Post\Event\Hidden;
 use Flarum\Post\Event\Posted;

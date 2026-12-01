@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\DiscussionParticipants\Tests\integration\api;
+namespace ErnestDefoe\DiscussionParticipants\Tests\integration\api;
 
 use Carbon\Carbon;
-use Ernestdefoe\DiscussionParticipants\ParticipantSynchronizer;
+use ErnestDefoe\DiscussionParticipants\ParticipantSynchronizer;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\DiscussionResource;
 use Flarum\Discussion\Discussion;

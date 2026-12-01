@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\DiscussionParticipants;
+namespace ErnestDefoe\DiscussionParticipants;
 
 use Flarum\Settings\SettingsRepositoryInterface;
 

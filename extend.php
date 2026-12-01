@@ -1,13 +1,13 @@
 <?php
 
-use Ernestdefoe\DiscussionParticipants\Api\AuthorEagerLoads;
-use Ernestdefoe\DiscussionParticipants\Api\Controller\ListParticipantsController;
-use Ernestdefoe\DiscussionParticipants\Api\Controller\RebuildController;
-use Ernestdefoe\DiscussionParticipants\Console\PopulateCommand;
-use Ernestdefoe\DiscussionParticipants\Listener\SyncParticipants;
-use Ernestdefoe\DiscussionParticipants\ParticipantMeta;
-use Ernestdefoe\DiscussionParticipants\ParticipantQuery;
-use Ernestdefoe\DiscussionParticipants\Settings;
+use ErnestDefoe\DiscussionParticipants\Api\AuthorEagerLoads;
+use ErnestDefoe\DiscussionParticipants\Api\Controller\ListParticipantsController;
+use ErnestDefoe\DiscussionParticipants\Api\Controller\RebuildController;
+use ErnestDefoe\DiscussionParticipants\Console\PopulateCommand;
+use ErnestDefoe\DiscussionParticipants\Listener\SyncParticipants;
+use ErnestDefoe\DiscussionParticipants\ParticipantMeta;
+use ErnestDefoe\DiscussionParticipants\ParticipantQuery;
+use ErnestDefoe\DiscussionParticipants\Settings;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\DiscussionResource;
 use Flarum\Api\Resource\PostResource;

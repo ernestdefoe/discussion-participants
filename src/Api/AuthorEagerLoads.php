@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\DiscussionParticipants\Api;
+namespace ErnestDefoe\DiscussionParticipants\Api;
 
 use Flarum\Api\Endpoint\Endpoint;
 use Tobyz\JsonApiServer\Context;

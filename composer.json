@@ -30,12 +30,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\DiscussionParticipants\\": "src/"
-        }
+            "ErnestDefoe\\DiscussionParticipants\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\DiscussionParticipants\\Tests\\": "tests/"
+            "ErnestDefoe\\DiscussionParticipants\\Tests\\": "tests/"
         }
     },
     "extra": {

@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\DiscussionParticipants\Console;
+namespace ErnestDefoe\DiscussionParticipants\Console;
 
-use Ernestdefoe\DiscussionParticipants\DiscussionParticipant;
-use Ernestdefoe\DiscussionParticipants\ParticipantSynchronizer;
+use ErnestDefoe\DiscussionParticipants\DiscussionParticipant;
+use ErnestDefoe\DiscussionParticipants\ParticipantSynchronizer;
 use Flarum\Console\AbstractCommand;
 use Flarum\Discussion\Discussion;
 use Symfony\Component\Console\Helper\ProgressBar;

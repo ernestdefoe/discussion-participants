@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\DiscussionParticipants;
+namespace ErnestDefoe\DiscussionParticipants;
 
 use Flarum\Discussion\Discussion;
 use Flarum\User\User;

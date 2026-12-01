@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\DiscussionParticipants\Api\Controller;
+namespace ErnestDefoe\DiscussionParticipants\Api\Controller;
 
-use Ernestdefoe\DiscussionParticipants\Console\PopulateCommand;
-use Ernestdefoe\DiscussionParticipants\DiscussionParticipant;
-use Ernestdefoe\DiscussionParticipants\ParticipantSynchronizer;
+use ErnestDefoe\DiscussionParticipants\Console\PopulateCommand;
+use ErnestDefoe\DiscussionParticipants\DiscussionParticipant;
+use ErnestDefoe\DiscussionParticipants\ParticipantSynchronizer;
 use Flarum\Discussion\Discussion;
 use Flarum\Http\RequestUtil;
 use Illuminate\Support\Arr;

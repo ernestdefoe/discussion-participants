@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\DiscussionParticipants\Api\Controller;
+namespace ErnestDefoe\DiscussionParticipants\Api\Controller;
 
-use Ernestdefoe\DiscussionParticipants\Settings;
+use ErnestDefoe\DiscussionParticipants\Settings;
 use Flarum\Discussion\Discussion;
 use Flarum\Http\RequestUtil;
 use Flarum\Http\SlugManager;
