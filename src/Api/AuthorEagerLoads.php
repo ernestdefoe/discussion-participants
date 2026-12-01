@@ -2,8 +2,8 @@
 
 namespace Ernestdefoe\DiscussionParticipants\Api;
 
-use Tobyz\JsonApiServer\Context;
 use Flarum\Api\Endpoint\Endpoint;
+use Tobyz\JsonApiServer\Context;
 
 /**
  * Whatever the endpoint eager loads for a discussion's author, loaded for the
