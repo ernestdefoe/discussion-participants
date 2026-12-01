@@ -46,7 +46,10 @@
                 "name": "fas fa-users",
                 "backgroundColor": "#0ea5e9",
                 "color": "#fff"
-            }
+            },
+            "optional-dependencies": [
+                "flarum/tags"
+            ]
         }
     },
     "require-dev": {
