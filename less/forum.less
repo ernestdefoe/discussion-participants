@@ -229,3 +229,8 @@
     color: var(--alert-error-color);
   }
 }
+
+// Right-to-left: the previous and next page chevrons point the reading direction.
+.ParticipantsModal-pagination:dir(rtl) :is(.fa-chevron-left, .fa-chevron-right) {
+  transform: scaleX(-1);
+}
